@@ -6,7 +6,8 @@ status: done
 repo: neptunedev77/miaUM
 stack: [next.js, postgresql, prisma]
 kind: personal
-featured: false
+visible: true
+home: false
 order: 5
 icon: search
 features:

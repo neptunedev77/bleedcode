@@ -6,7 +6,8 @@ status: done
 repo: neptunedev77/metal-shell
 stack: [python]
 kind: personal
-featured: false
+visible: true
+home: false
 order: 6
 icon: terminal
 features:

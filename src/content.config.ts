@@ -16,7 +16,12 @@ const projects = defineCollection({
     repo: z.string().regex(/^[\w.-]+\/[\w.-]+$/, 'use owner/name').optional(),
     stack: z.array(z.string()).min(1),
     kind: z.enum(['personal', 'academic']),
-    featured: z.boolean(),
+    /** Show this project on the site at all (default true). */
+    visible: z.boolean().default(true),
+    /** One of the projects on the home page (2 are shown, by `order`). */
+    home: z.boolean().default(false),
+    /** Hide the project if its GitHub repo no longer exists (default true). */
+    checkRepo: z.boolean().default(true),
     order: z.number().int(),
     /** Pixel icon from src/lib/icons.ts, used when there is no logo. */
     icon: z.enum(iconNames),
@@ -24,8 +29,6 @@ const projects = defineCollection({
     logo: z.string().optional(),
     /** 3–4 short points for the project page. */
     features: z.array(z.string()).max(4).default([]),
-    /** Optional screenshots for the detail page (public paths). */
-    screenshots: z.array(z.object({ src: z.string(), alt: z.string() })).default([]),
   }),
 });
 

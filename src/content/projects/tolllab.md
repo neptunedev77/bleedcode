@@ -6,7 +6,8 @@ status: done
 repo: neptunedev77/TollLab
 stack: [react, three.js]
 kind: personal
-featured: true
+visible: true
+home: false
 order: 3
 icon: toll
 features:

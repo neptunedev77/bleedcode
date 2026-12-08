@@ -7,7 +7,8 @@ url: https://lana.bleedcode.space
 repo: neptunedev77/lana
 stack: [typescript, vite]
 kind: personal
-featured: true
+visible: true
+home: true
 order: 0
 icon: vinyl
 features:
