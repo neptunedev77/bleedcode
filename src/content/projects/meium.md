@@ -7,7 +7,8 @@ url: https://meium.space
 repo: neptunedev77/meiUM
 stack: [html, css, js]
 kind: academic
-featured: true
+visible: true
+home: true
 order: 1
 icon: book
 features:

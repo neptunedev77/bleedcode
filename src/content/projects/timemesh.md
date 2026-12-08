@@ -6,7 +6,8 @@ status: done
 repo: neptunedev77/TimeMesh
 stack: [next.js, supabase]
 kind: personal
-featured: true
+visible: true
+home: false
 order: 2
 icon: calendar
 features:

@@ -6,7 +6,8 @@ status: done
 repo: neptunedev77/riffspace
 stack: [react, typescript]
 kind: personal
-featured: true
+visible: true
+home: false
 order: 4
 icon: pick
 features:
